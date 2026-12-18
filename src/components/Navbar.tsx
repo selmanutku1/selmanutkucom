@@ -43,17 +43,22 @@ export function Navbar({ onNavigate, activeSection }: NavbarProps) {
 
   return (
     <header className="sticky top-0 z-40 border-b border-[#DCE7F2]/90 bg-white/85 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-[1200px] items-center justify-between gap-6 px-6 lg:h-[72px] lg:gap-8 lg:px-8">
-        {/* Zone 1: Brand Wordmark */}
+      <div className="mx-auto flex h-24 max-w-[1200px] items-center justify-between gap-6 px-6 lg:h-32 lg:gap-8 lg:px-8">
+        {/* Zone 1: Brand Logo */}
         <a
           href={homeHref}
           onClick={(e) => {
             e.preventDefault();
             handleNavClick(homeHref);
           }}
-          className="whitespace-nowrap shrink-0 text-[17px] font-bold tracking-[-0.02em] text-[#0A192F] transition-opacity duration-150 hover:opacity-75"
+          className="flex items-center gap-2 whitespace-nowrap shrink-0 transition-opacity duration-150 hover:opacity-80"
+          aria-label={SITE_CONFIG.fullName}
         >
-          {SITE_CONFIG.fullName}
+          <img
+            src={SITE_CONFIG.logoBlack}
+            alt={SITE_CONFIG.fullName}
+            className="h-20 sm:h-28 w-auto object-contain"
+          />
         </a>
 
         {/* Zone 2: Clean Single-Line Navigation Links */}

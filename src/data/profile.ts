@@ -53,6 +53,7 @@ export const SITE_CONFIG = {
   googleScholarUrl: 'https://scholar.google.com/scholar?q=Selman+Utku',
   // Portre fotoğrafını değiştirmek için yalnızca aşağıdaki görsel yolunu güncelleyin.
   portraitImage: '/assets/aistudio/selman-utku-com_c1d77ca5.png',
+  logoBlack: '/assets/aistudio/selman-utku-logo-black.png',
   ogImage: '/og-image.png',
   ogImageWidth: 1200,
   ogImageHeight: 549,

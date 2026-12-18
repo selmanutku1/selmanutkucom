@@ -38,9 +38,14 @@ export function Footer({ onNavigate }: FooterProps) {
                 e.preventDefault();
                 onNavigate(homeHref);
               }}
-              className="text-[15px] font-bold tracking-[0.14em] text-[#0A192F]"
+              className="inline-block transition-opacity duration-150 hover:opacity-85"
+              aria-label={SITE_CONFIG.fullName}
             >
-              {SITE_CONFIG.brandName}
+              <img
+                src={SITE_CONFIG.logoBlack}
+                alt={SITE_CONFIG.fullName}
+                className="h-20 sm:h-28 w-auto object-contain mx-auto md:mx-0"
+              />
             </a>
             <p className="mx-auto mt-4 max-w-[40ch] text-[14px] leading-[1.7] text-[#465B71] md:mx-0">
               {profile.footerSummary}
